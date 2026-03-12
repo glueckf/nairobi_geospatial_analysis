@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+
+# IDE
+.idea/
+
+# Raw source data (too large for GitHub — download via notebook)
+data/
+gis_osm_buildings_a_free_1.*
+gis_osm_roads_free_1.*
+cache/
+
+# Generated output files (too large for GitHub — regenerate via notebook)
+*.gpkg
+*.tif
+*.tif.aux.xml
+nairobi_osm.gpkg
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
